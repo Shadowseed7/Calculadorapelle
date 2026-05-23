@@ -6,7 +6,7 @@ package vista;
 
 /**
  *
- * @author Esteban
+ * @author Yo soy el author
  */
 public class Calc extends javax.swing.JFrame {
     
